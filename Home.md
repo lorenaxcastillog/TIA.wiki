@@ -13,12 +13,6 @@ En este trabajo, se replicó el trabajo de **W. R. Silva, Classification of Mamm
 
 La base de datos utilizada fue MIAS Database(http://peipa.essex.ac.uk/info/mias.html)
 
-```
-Ejemplos de los archivos de la base de datos:
-![](images/mdb001.pgm)
-![](images/mdb002.pgm)
-
-``` 
 
 ## Implementado con
 
@@ -30,7 +24,6 @@ Ejemplos de los archivos de la base de datos:
 ```
 Arquitectura:
 
-![](images/architecture.png)
 ```
 Configuración de la red:
 
